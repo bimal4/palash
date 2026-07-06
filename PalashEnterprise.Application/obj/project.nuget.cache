@@ -1,0 +1,22 @@
+{
+  "version": 2,
+  "dgSpecHash": "VpM7+v0mmGc=",
+  "success": true,
+  "projectFilePath": "J:\\Microware\\PalashEnterprise\\PalashEnterprise.Application\\PalashEnterprise.Application.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Bimal\\.nuget\\packages\\bcrypt.net-next\\4.2.0\\bcrypt.net-next.4.2.0.nupkg.sha512",
+    "C:\\Users\\Bimal\\.nuget\\packages\\microsoft.extensions.dependencyinjection\\9.0.15\\microsoft.extensions.dependencyinjection.9.0.15.nupkg.sha512",
+    "C:\\Users\\Bimal\\.nuget\\packages\\microsoft.extensions.dependencyinjection.abstractions\\9.0.15\\microsoft.extensions.dependencyinjection.abstractions.9.0.15.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1900",
+      "level": "Warning",
+      "message": "Error occurred while getting package vulnerability data: Unable to load the service index for source https://api.nuget.org/v3/index.json.",
+      "projectPath": "J:\\Microware\\PalashEnterprise\\PalashEnterprise.Application\\PalashEnterprise.Application.csproj",
+      "warningLevel": 1,
+      "filePath": "J:\\Microware\\PalashEnterprise\\PalashEnterprise.Application\\PalashEnterprise.Application.csproj",
+      "targetGraphs": []
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "PalashEnterprise.Domain/1.0.0": {
+        "runtime": {
+          "PalashEnterprise.Domain.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "PalashEnterprise.Domain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

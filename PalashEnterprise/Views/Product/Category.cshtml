@@ -1,0 +1,93 @@
+﻿@model PalashEnterprise.Application.DTOs.Product.CategoryRequest
+@{
+    ViewData["Title"] = "Category";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<div class="page-head fade-in">
+    <div>
+        <h1>Category Master</h1>
+        <p>Define the top-level product categories used across the catalogue.</p>
+    </div>
+</div>
+
+<div class="grid-2col">
+
+    <!-- Add Category -->
+    <div class="panel fade-in">
+        <div class="panel-head">
+            <h3>Add Category</h3>
+        </div>
+
+        <form asp-action="CreateCategory"
+              asp-controller="Product"
+              method="post"
+              enctype="multipart/form-data"
+              class="form-grid">
+
+            <div class="field full">
+                <label asp-for="CategoryName"></label>
+                <input asp-for="CategoryName"
+                       class="form-control"
+                       placeholder="Enter Category Name" />
+                <span asp-validation-for="CategoryName" class="text-danger"></span>
+            </div>
+
+            <div class="field full">
+                <label>Status</label>
+
+                <select asp-for="IsActive" class="form-control">
+                    <option value="Yes">Active</option>
+                    <option value="No">Inactive</option>
+                </select>
+            </div>
+
+            <div class="field full">
+                <label>Image</label>
+
+                <input asp-for="Image"
+                       type="file"
+                       class="form-control" />
+            </div>
+
+            <input type="hidden" asp-for="CreatedBy" value="Admin" />
+
+            <div class="form-actions">
+                <button type="submit" class="btn btn-primary">
+                    Save Category
+                </button>
+            </div>
+
+        </form>
+    </div>
+
+    <!-- Category List -->
+    <div class="panel fade-in" style="animation-delay:.05s">
+        <div class="panel-head">
+            <h3>Categories</h3>
+        </div>
+
+        <div class="table-wrap">
+            <table class="data">
+                <thead>
+                    <tr>
+                        <th>Category</th>
+                        <th>Status</th>
+                        <th>Image</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    <!-- Bind data here -->
+                </tbody>
+            </table>
+        </div>
+    </div>
+
+</div>
+
+@section Scripts
+{
+    <partial name="_ValidationScriptsPartial" />
+}

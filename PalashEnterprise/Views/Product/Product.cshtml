@@ -1,0 +1,63 @@
+﻿@{
+    ViewData["Title"] = "Product";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+
+<div class="page-head fade-in">
+    <div>
+        <h1>Product Addition</h1>
+        <p>Add a new product to the catalogue. New products are sent for Super Admin approval before going live.</p>
+    </div>
+</div>
+
+<div class="panel fade-in">
+    <div class="panel-head">
+        <div>
+            <h3>New Product Details</h3>
+            <p class="hint">Category, Unit and Package Size lists come from their respective masters.</p>
+        </div>
+    </div>
+    <form class="form-grid cols-3" id="productForm">
+        <div class="field full"><label>Product Name <span class="req">*</span></label><input type="text" id="prodName" placeholder="e.g. Basmati Rice 25kg" required></div>
+
+        <div class="field"><label>Category <span class="req">*</span></label><select id="prodCategory" required></select></div>
+        <div class="field"><label>Sub Category</label><select id="prodSubcategory"></select></div>
+        <div class="field"><label>Supplier</label><select id="prodSupplier"></select></div>
+
+        <div class="field"><label>Unit <span class="req">*</span></label><select id="prodUnit" required></select></div>
+        <div class="field"><label>Package Size</label><select id="prodPackage"></select></div>
+        <div class="field"><label>HSN Code</label><input type="text" id="prodHsn" placeholder="e.g. 1006"></div>
+
+        <div class="field"><label>Purchase Price (₹) <span class="req">*</span></label><input type="number" id="prodPurchase" placeholder="0.00" min="0" step="0.01" required></div>
+        <div class="field"><label>Selling Price (₹) <span class="req">*</span></label><input type="number" id="prodSelling" placeholder="0.00" min="0" step="0.01" required></div>
+        <div class="field"><label>MRP (₹) <span class="req">*</span></label><input type="number" id="prodMrp" placeholder="0.00" min="0" step="0.01" required></div>
+
+        <div class="field full"><label>Description</label><textarea id="prodDesc" placeholder="Short description or notes about the product…"></textarea></div>
+
+        <div class="form-note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" /><path d="M12 16v-4M12 8h.01" /></svg>
+            New products go live only after they're approved by the Super Admin. Track their status under Approval Status.
+        </div>
+
+        <div class="form-actions">
+            <button type="submit" class="btn btn-primary"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14" /></svg>Submit for Approval</button>
+            <button type="reset" class="btn btn-ghost">Clear Form</button>
+        </div>
+    </form>
+</div>
+
+<div class="panel fade-in" style="animation-delay:.05s">
+    <div class="panel-head">
+        <h3>Recently Added Products</h3>
+        <div class="mini-search"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7" /><path d="m21 21-4.3-4.3" /></svg><input type="text" id="productAddSearch" placeholder="Search products…"></div>
+    </div>
+    <div class="table-wrap">
+        <table class="data">
+            <thead><tr><th>Product</th><th>Category</th><th>Unit / Size</th><th>MRP</th><th>Added</th><th>Status</th></tr></thead>
+            <tbody id="productAddBody"></tbody>
+        </table>
+    </div>
+</div>
+
+

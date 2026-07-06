@@ -1,0 +1,29 @@
+﻿
+@{
+    ViewData["Title"] = "Unit";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<div class="page-head fade-in">
+    <div><h1>Unit Master</h1><p>Manage the measurement units used when adding products (kg, litre, piece, etc).</p></div>
+</div>
+<div class="grid-2col">
+    <div class="panel fade-in">
+        <div class="panel-head"><h3>Add Unit</h3></div>
+        <form class="form-grid" id="unitForm">
+            <div class="field full"><label>Unit Name <span class="req">*</span></label><input type="text" id="unitName" placeholder="e.g. Kilogram" required></div>
+            <div class="field full"><label>Short Code <span class="req">*</span></label><input type="text" id="unitCode" placeholder="e.g. kg" required></div>
+            <div class="form-actions"><button type="submit" class="btn btn-primary"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14" /></svg>Add Unit</button></div>
+        </form>
+    </div>
+    <div class="panel fade-in" style="animation-delay:.05s">
+        <div class="panel-head"><h3>Units</h3></div>
+        <div class="table-wrap">
+            <table class="data">
+                <thead><tr><th>Unit Name</th><th>Short Code</th><th></th></tr></thead>
+                <tbody id="unitBody"></tbody>
+            </table>
+        </div>
+    </div>
+</div>
+

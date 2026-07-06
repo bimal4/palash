@@ -1,0 +1,6 @@
+@PalashEnterprise.API_HostAddress = http://localhost:5068
+
+GET {{PalashEnterprise.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

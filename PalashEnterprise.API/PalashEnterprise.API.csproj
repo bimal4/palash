@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="9.0.11" />
+    <PackageReference Include="Swashbuckle.AspNetCore" Version="9.0.6" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\PalashEnterprise.Application\PalashEnterprise.Application.csproj" />
+    <ProjectReference Include="..\PalashEnterprise.Common\PalashEnterprise.Common.csproj" />
+    <ProjectReference Include="..\PalashEnterprise.Domain\PalashEnterprise.Domain.csproj" />
+    <ProjectReference Include="..\PalashEnterprise.Infrastructure\PalashEnterprise.Infrastructure.csproj" />
+    <ProjectReference Include="..\PalashEnterprise.Persistence\PalashEnterprise.Persistence.csproj" />
+  </ItemGroup>
+
+</Project>

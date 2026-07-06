@@ -1,0 +1,71 @@
+﻿@{
+    Layout = "_AdminLayout";
+    ViewData["Title"] = "Dashboard";
+}
+
+@*
+    Dummy Admin Dashboard
+    ======================
+    Just enough static content to prove the layout works end to end.
+    The stat numbers below are hardcoded placeholders — wire them up to
+    real data (via the Application/Infrastructure layers already in this
+    solution) when this page gets built out for real.
+*@
+<section class="module-panel show" id="panel-dashboard">
+<div class="page-head fade-in">
+    <div>
+        <h1>Admin Dashboard</h1>
+        <p>Onboard suppliers, add products, manage masters — and track what's awaiting Super Admin approval.</p>
+    </div>
+    <div class="as-of">As of Today</div>
+</div>
+
+<div class="stat-grid">
+    <div class="stat-card grad-orange fade-in">
+        <div class="stat-top">
+            <div class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4" /><circle cx="12" cy="12" r="9" /></svg></div>
+        </div>
+        <div class="stat-label">Pending Approvals</div>
+        <div class="stat-value">0</div>
+        <div class="stat-trend up"><span class="sub">Awaiting Super Admin review</span></div>
+    </div>
+    <div class="stat-card grad-teal fade-in" style="animation-delay:.04s">
+        <div class="stat-top">
+            <div class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 8V6a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-2" /><path d="M22 12h-6a2 2 0 0 0 0 4h6v-4Z" /></svg></div>
+        </div>
+        <div class="stat-label">Suppliers Registered</div>
+        <div class="stat-value">0</div>
+        <div class="stat-trend up"><span class="sub">This month</span></div>
+    </div>
+    <div class="stat-card grad-blue fade-in" style="animation-delay:.08s">
+        <div class="stat-top">
+            <div class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 7 12 3 4 7m16 0-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4" /></svg></div>
+        </div>
+        <div class="stat-label">Products Added</div>
+        <div class="stat-value">0</div>
+        <div class="stat-trend up"><span class="sub">This month</span></div>
+    </div>
+    <div class="stat-card grad-navy fade-in" style="animation-delay:.12s">
+        <div class="stat-top">
+            <div class="stat-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /><circle cx="9" cy="7" r="4" /><path d="M22 21v-2a4 4 0 0 0-3-3.87" /><path d="M16 3.13a4 4 0 0 1 0 7.75" /></svg></div>
+        </div>
+        <div class="stat-label">Active Users</div>
+        <div class="stat-value">0</div>
+        <div class="stat-trend up"><span class="sub">Across all roles</span></div>
+    </div>
+</div>
+
+<div class="panel fade-in">
+    <div class="panel-head">
+        <div>
+            <h3>Build this page</h3>
+            <p class="hint">This panel is a placeholder — replace it with real content (recent submissions, an approvals table, activity feed, whatever the next module needs).</p>
+        </div>
+    </div>
+    <div class="empty-state">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" /><path d="M3 9h18" /><path d="M9 21V9" /></svg>
+        <b>Dummy content only</b>
+        <span>Layout and chrome are wired up — this is where the real dashboard content goes.</span>
+    </div>
+</div>
+</section>

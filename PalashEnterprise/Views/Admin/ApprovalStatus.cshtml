@@ -1,0 +1,31 @@
+﻿
+@{
+    ViewData["Title"] = "ApprovalStatus";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<div class="page-head fade-in">
+    <div>
+        <h1>Approval by Super Admin</h1>
+        <p>Track the review status of every supplier and product you have submitted. This list is read-only — approvals are actioned by the Super Admin.</p>
+    </div>
+</div>
+
+<div class="panel fade-in">
+    <div class="panel-head">
+        <h3>All Submissions</h3>
+        <div class="tabs-row" id="approvalTabs">
+            <div class="chip-btn on" data-filter="all">All</div>
+            <div class="chip-btn" data-filter="pending">Pending</div>
+            <div class="chip-btn" data-filter="approved">Approved</div>
+            <div class="chip-btn" data-filter="rejected">Rejected</div>
+        </div>
+    </div>
+    <div class="table-wrap">
+        <table class="data">
+            <thead><tr><th>Type</th><th>Name</th><th>Submitted By</th><th>Date</th><th>Status</th><th>Super Admin Remarks</th></tr></thead>
+            <tbody id="approvalBody"></tbody>
+        </table>
+    </div>
+</div>
+

@@ -1,0 +1,30 @@
+﻿@{
+    ViewData["Title"] = "SubCategory";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+
+<div class="page-head fade-in">
+    <div><h1>Sub Category Master</h1><p>Break each category down into finer sub categories.</p></div>
+</div>
+<div class="grid-2col">
+    <div class="panel fade-in">
+        <div class="panel-head"><h3>Add Sub Category</h3></div>
+        <form class="form-grid" id="subcategoryForm">
+            <div class="field full"><label>Parent Category <span class="req">*</span></label><select id="subcatParent" required></select></div>
+            <div class="field full"><label>Sub Category Name <span class="req">*</span></label><input type="text" id="subcatName" placeholder="e.g. Rice & Grains" required></div>
+            <div class="form-actions"><button type="submit" class="btn btn-primary"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14" /></svg>Add Sub Category</button></div>
+        </form>
+    </div>
+    <div class="panel fade-in" style="animation-delay:.05s">
+        <div class="panel-head"><h3>Sub Categories</h3></div>
+        <div class="table-wrap">
+            <table class="data">
+                <thead><tr><th>Sub Category</th><th>Parent Category</th><th>Status</th><th></th></tr></thead>
+                <tbody id="subcategoryBody"></tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
+

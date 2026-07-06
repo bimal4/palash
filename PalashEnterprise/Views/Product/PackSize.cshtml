@@ -1,0 +1,29 @@
+﻿
+@{
+    ViewData["Title"] = "PackSize";
+    Layout = "~/Views/Shared/_AdminLayout.cshtml";
+}
+
+<div class="page-head fade-in">
+    <div><h1>Package Size Master</h1><p>Define standard package sizes (e.g. 500g, 1kg, 5L) linked to a unit.</p></div>
+</div>
+<div class="grid-2col">
+    <div class="panel fade-in">
+        <div class="panel-head"><h3>Add Package Size</h3></div>
+        <form class="form-grid" id="packageForm">
+            <div class="field full"><label>Size Value <span class="req">*</span></label><input type="text" id="pkgValue" placeholder="e.g. 500" required></div>
+            <div class="field full"><label>Unit <span class="req">*</span></label><select id="pkgUnit" required></select></div>
+            <div class="form-actions"><button type="submit" class="btn btn-primary"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14" /></svg>Add Package Size</button></div>
+        </form>
+    </div>
+    <div class="panel fade-in" style="animation-delay:.05s">
+        <div class="panel-head"><h3>Package Sizes</h3></div>
+        <div class="table-wrap">
+            <table class="data">
+                <thead><tr><th>Package Size</th><th>Unit</th><th></th></tr></thead>
+                <tbody id="packageBody"></tbody>
+            </table>
+        </div>
+    </div>
+</div>
+
